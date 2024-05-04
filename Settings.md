@@ -1,4 +1,4 @@
-# 브랜치 전략
+# 브랜치 전략 : Git Flow
 ![](blob:https://velog.io/3c152b33-aa2e-4b56-9262-684fe1a1b2ae)
 Git Flow 전략 : 항상 유지되는 `main`, `develop` 과 merge 후 사라지는 `feature`, `release`, `hotfix` 로 구성
 ### main
