@@ -22,7 +22,8 @@ Git Flow 전략 : 항상 유지되는 `main`, `develop` 과 merge 후 사라지�
 
 # Git Type
 `Feat` : 새로운 기능 추가<br>
-`Fix` : 버그 수정<br>
+`Fix` : build 관련 파일 수정에 대한 커밋<br>
+`Build` : 빌드 관련 파일 수정에 대한 커밋<br>
 `Docs` : 문서 관련<br>
 `Format` : 스타일 변경(수정, 들여쓰기 추가)<br>
 `Refactor` : 코드 리팩토링<br>
@@ -30,7 +31,8 @@ Git Flow 전략 : 항상 유지되는 `main`, `develop` 과 merge 후 사라지�
 `Env` : 설정 정보, 환경 변수 등 수정<br>
 `CI` : CI 설정 파일 수정/ 빌드 관련 파일 수정<br>
 `Perf` : 성능 개선<br>
-`Chore` : 그 외 기타사항<br>
+`Chore` : 그 외 기타 사항<br>
+`Style` : 코드 스타일 혹은 포맷 등에 관한 커밋<br>
 ```
 <type> : <title> (<#issueNumber>)
 
