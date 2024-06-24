@@ -2,3 +2,4 @@
 
 ### [USECASE: USER](https://github.com/f-lab-edu/hyeongarl/wiki/1.-USECASE_User)
 ### [USERCASE: ADMIN](https://github.com/f-lab-edu/hyeongarl/wiki/2.-USECASE_Admin)
+### [API](https://github.com/f-lab-edu/hyeongarl/wiki/3.-API)
