@@ -22,7 +22,7 @@ Git Flow 전략 : 항상 유지되는 `main`, `develop` 과 merge 후 사라지�
 
 # Git Type
 `Feat` : 새로운 기능 추가<br>
-`Fix` : build 관련 파일 수정에 대한 커밋<br>
+`Fix` : 버그 수정 대한 커밋<br>
 `Build` : 빌드 관련 파일 수정에 대한 커밋<br>
 `Docs` : 문서 관련<br>
 `Format` : 스타일 변경(수정, 들여쓰기 추가)<br>
